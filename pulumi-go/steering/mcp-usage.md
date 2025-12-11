@@ -34,6 +34,12 @@ Guidelines for using the Pulumi MCP server tools to generate high-quality Go inf
 | `neo-continue-task` | Resume or poll task progress |
 | `neo-reset-conversation` | Reset Neo context |
 
+### Deployment Tools
+
+| Tool | Description |
+|------|-------------|
+| `deploy-to-aws` | Generate AWS infrastructure code |
+
 ## Pre-Generation Requirements
 
 Before creating Pulumi Go code:

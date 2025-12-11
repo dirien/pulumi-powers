@@ -12,7 +12,8 @@
       "Bash(git commit:*)",
       "Bash(git remote add:*)",
       "Bash(git push:*)",
-      "mcp__ref__ref_search_documentation"
+      "mcp__ref__ref_search_documentation",
+      "Bash(git checkout:*)"
     ]
   }
 }

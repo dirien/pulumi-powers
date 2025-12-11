@@ -1,5 +1,7 @@
 # Pulumi Powers for Kiro
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A collection of [Kiro Powers](https://kiro.dev/docs/powers/) for [Pulumi](https://www.pulumi.com/) Infrastructure as Code development.
 
 ## Available Powers
@@ -185,11 +187,11 @@ The Pulumi MCP server provides:
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit issues or pull requests.
+Contributions are welcome! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
 
 ## License
 
-MIT
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
 
 ## Disclaimer
 
