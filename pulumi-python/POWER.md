@@ -43,4 +43,5 @@ When the user asks to get started with Pulumi Python or wants to create a new pr
 - **code-style** — Python conventions and patterns (auto-loads for .py files in Pulumi projects)
 - **esc-integration** — ESC environment and secrets management
 - **best-practices** — Security, organization, and deployment patterns
+- **idp-patterns** — Internal Developer Platform best practices (Templates, Components, Environments, Policies)
 - **mcp-usage** — Guidelines for using Pulumi MCP server tools

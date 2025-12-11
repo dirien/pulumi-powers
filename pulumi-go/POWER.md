@@ -42,4 +42,5 @@ When the user asks to get started with Pulumi Go or wants to create a new projec
 - **code-style** — Go conventions and patterns (auto-loads for .go files in Pulumi projects)
 - **esc-integration** — ESC environment and secrets management
 - **best-practices** — Security, organization, and deployment patterns
+- **idp-patterns** — Internal Developer Platform best practices (Templates, Components, Environments, Policies)
 - **mcp-usage** — Guidelines for using Pulumi MCP server tools

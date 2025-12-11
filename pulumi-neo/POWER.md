@@ -41,4 +41,5 @@ When the user asks to use Pulumi Neo or wants to automate infrastructure tasks:
 - **task-management** — Creating, monitoring, and managing Neo tasks
 - **entity-context** — Using stacks, repos, and PRs as context
 - **best-practices** — Guidelines for effective Neo usage
+- **idp-patterns** — Using Neo for Internal Developer Platform workflows
 - **mcp-usage** — MCP tools for Neo delegation
