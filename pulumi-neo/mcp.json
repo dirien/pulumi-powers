@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pulumi": {
+      "transport": "http",
+      "url": "https://mcp.ai.pulumi.com/mcp"
+    }
+  }
+}
